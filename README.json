@@ -52,7 +52,7 @@
                 "open_issues": 45,
                 "owner": "howdyai",
                 "repo": "botkit",
-                "stars": 11579,
+                "stars": 11576,
                 "topics": [
                   "bot",
                   "bot-application",
@@ -523,8 +523,8 @@
                     "id": 62836827,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T16:10:25Z",
-                    "open_issues": 129,
+                    "last_commit": "2026-11-28T13:02:10Z",
+                    "open_issues": 130,
                     "owner": "webex",
                     "repo": "webex-js-sdk",
                     "stars": 205,
@@ -762,8 +762,8 @@
                 "id": 62836827,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T16:10:25Z",
-                "open_issues": 129,
+                "last_commit": "2026-11-28T13:02:10Z",
+                "open_issues": 130,
                 "owner": "webex",
                 "repo": "webex-js-sdk",
                 "stars": 205,
@@ -1880,7 +1880,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:52:34.716Z",
+    "last_updated": "2026-11-28T15:43:48.729Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Cisco Webex resources for developers",
